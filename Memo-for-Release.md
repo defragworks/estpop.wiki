@@ -1,11 +1,12 @@
 # Packaging
 
 ```
-$ python setup.py bdist_wheel
+% python setup.py sdist
+% python setup.py bdist_wheel
 ```
 
 # Upload
 
 ```
-$ twine upload dist/*
+% twine upload dist/*
 ```
